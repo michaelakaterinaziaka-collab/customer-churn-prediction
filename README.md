@@ -44,6 +44,7 @@ Risk level (Low / Medium / High)
  Missing a churner (false negative) is more costly than a false alarm, so maximizing recall is essential.
 
 # Project Structure
+```text
 Customer_churn_app/
 │
 ├── app.py # Streamlit web application
@@ -51,15 +52,16 @@ Customer_churn_app/
 ├── encoders.pkl # Encoders for categorical features
 ├── requirements.txt # Required Python libraries
 ├── README.md # Project documentation
-└── Customer_churn_prediction.ipynb # Model development notebook
-
+└── notebooks/
+    └── Customer_churn_prediction.ipynb # Model development notebook
+```
 # How to Run the Application Locally
 1. Clone or download this repository
 2. Navigate to the project folder
 3. Install dependencies:
   ```bash
      pip install -r requirements.txt
-
+  ```
 # Run the Streamlit app:
   streamlit run app.py
 
